@@ -1,0 +1,12 @@
+{
+    "name": "ProfileSwap",
+    "description": "Replace any user's avatar, banner, accessories and profile with another Discord user's using their ID. Client-side only.",
+    "authors": [
+        {
+            "name": "YourUsername",
+            "id": "000000000000000000"
+        }
+    ],
+    "main": "index.js",
+    "hash": ""
+}
